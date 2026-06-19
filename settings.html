@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Settings - Hospital CRM</title>
+
+<link rel="stylesheet" href="css/settings.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+<body>
+
+<div class="layout">
+
+<aside class="sidebar">
+
+<div class="logo">
+<i data-lucide="hospital"></i>
+<span>Hospital CRM</span>
+</div>
+
+<ul class="menu">
+<li><a href="dashboard.html"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+<li><a href="consult.html"><i data-lucide="stethoscope"></i> Consult</a></li>
+<li><a href="patients.html"><i data-lucide="users"></i> Patients</a></li>
+<li><a href="appointments.html"><i data-lucide="calendar-days"></i> Appointments</a></li>
+<li class="active"><a href="settings.html"><i data-lucide="settings"></i> Settings</a></li>
+</ul>
+
+</aside>
+
+<main class="main-content">
+
+<h2>Settings</h2>
+
+<div class="settings-grid">
+
+<div class="card">
+
+<h3>Hospital Information</h3>
+
+<input type="text" placeholder="Hospital Name">
+<input type="text" placeholder="Phone Number">
+<input type="email" placeholder="Email Address">
+<textarea placeholder="Hospital Address"></textarea>
+
+<button>Save Details</button>
+
+</div>
+
+<div class="card">
+
+<h3>Doctor Management</h3>
+
+<input type="text" placeholder="Doctor Name">
+
+<select>
+<option>Select Department</option>
+<option>General Medicine</option>
+<option>Cardiology</option>
+<option>Orthopedics</option>
+</select>
+
+<button>Add Doctor</button>
+
+</div>
+
+<div class="card">
+
+<h3>Departments</h3>
+
+<input type="text" placeholder="Department Name">
+
+<button>Add Department</button>
+
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="js/settings.js"></script>
+
+</body>
+</html>

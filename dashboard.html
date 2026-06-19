@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital CRM Dashboard</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i data-lucide="hospital"></i>
+            <span>Hospital CRM</span>
+        </div>
+
+        <ul class="menu">
+
+            <li class="active">
+                <a href="dashboard.html">
+                    <i data-lucide="layout-dashboard"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="consult.html">
+                    <i data-lucide="stethoscope"></i>
+                    Consult
+                </a>
+            </li>
+
+            <li>
+                <a href="patients.html">
+                    <i data-lucide="users"></i>
+                    Patients
+                </a>
+            </li>
+
+            <li>
+                <a href="appointments.html">
+                    <i data-lucide="calendar-days"></i>
+                    Appointments
+                </a>
+            </li>
+
+            <li>
+                <a href="settings.html">
+                    <i data-lucide="settings"></i>
+                    Settings
+                </a>
+            </li>
+
+        </ul>
+
+        <div class="logout">
+            <a href="login.html">
+                <i data-lucide="log-out"></i>
+                Logout
+            </a>
+        </div>
+
+    </aside>
+
+    <!-- Main -->
+    <main class="main-content">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+
+            <div>
+                <h2>Dashboard</h2>
+                <p>Welcome back, Admin</p>
+            </div>
+
+            <div class="profile">
+                <i data-lucide="bell"></i>
+
+                <div class="avatar">
+                    A
+                </div>
+            </div>
+
+        </header>
+
+        <!-- KPI Cards -->
+
+        <section class="kpi-grid">
+
+            <div class="card">
+                <h3>Today's Patients</h3>
+                <span>124</span>
+            </div>
+
+            <div class="card">
+                <h3>Appointments</h3>
+                <span>36</span>
+            </div>
+
+            <div class="card">
+                <h3>OP Generated</h3>
+                <span>89</span>
+            </div>
+
+            <div class="card">
+                <h3>Revenue</h3>
+                <span>₹24,500</span>
+            </div>
+
+        </section>
+
+        <!-- Quick Actions -->
+
+        <section class="actions">
+
+            <div class="section-header">
+                <h3>Quick Actions</h3>
+            </div>
+
+            <div class="action-grid">
+
+                <button>
+                    <i data-lucide="plus-circle"></i>
+                    New Consult
+                </button>
+
+                <button>
+                    <i data-lucide="calendar-plus"></i>
+                    Appointment
+                </button>
+
+                <button>
+                    <i data-lucide="search"></i>
+                    Search Patient
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Recent Patients -->
+
+        <section class="table-card">
+
+            <div class="section-header">
+                <h3>Recent Patients</h3>
+            </div>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Patient ID</th>
+                        <th>Name</th>
+                        <th>Mobile</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>PAT001</td>
+                        <td>Ravi Kumar</td>
+                        <td>9876543210</td>
+                        <td>19-06-2026</td>
+                    </tr>
+
+                    <tr>
+                        <td>PAT002</td>
+                        <td>Suresh</td>
+                        <td>9876543211</td>
+                        <td>19-06-2026</td>
+                    </tr>
+
+                    <tr>
+                        <td>PAT003</td>
+                        <td>Anil</td>
+                        <td>9876543212</td>
+                        <td>19-06-2026</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

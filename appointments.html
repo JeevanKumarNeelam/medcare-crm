@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Appointments - Hospital CRM</title>
+
+<link rel="stylesheet" href="css/appointments.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i data-lucide="hospital"></i>
+            <span>Hospital CRM</span>
+        </div>
+
+        <ul class="menu">
+            <li><a href="dashboard.html"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+            <li><a href="consult.html"><i data-lucide="stethoscope"></i> Consult</a></li>
+            <li><a href="patients.html"><i data-lucide="users"></i> Patients</a></li>
+            <li class="active"><a href="appointments.html"><i data-lucide="calendar-days"></i> Appointments</a></li>
+            <li><a href="settings.html"><i data-lucide="settings"></i> Settings</a></li>
+        </ul>
+
+    </aside>
+
+    <main class="main-content">
+
+        <div class="topbar">
+            <h2>Appointments</h2>
+        </div>
+
+        <div class="summary-grid">
+
+            <div class="card">
+                <h4>Today's Appointments</h4>
+                <span>28</span>
+            </div>
+
+            <div class="card">
+                <h4>Completed</h4>
+                <span>16</span>
+            </div>
+
+            <div class="card">
+                <h4>Pending</h4>
+                <span>12</span>
+            </div>
+
+        </div>
+
+        <div class="form-card">
+
+            <h3>Book Appointment</h3>
+
+            <div class="form-grid">
+
+                <input type="text" placeholder="Patient Name">
+
+                <input type="text" placeholder="Mobile Number">
+
+                <select>
+                    <option>Select Doctor</option>
+                    <option>Dr. Ravi</option>
+                    <option>Dr. Suresh</option>
+                </select>
+
+                <input type="date">
+
+                <input type="time">
+
+            </div>
+
+            <button class="save-btn">
+                Book Appointment
+            </button>
+
+        </div>
+
+        <div class="table-card">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Patient</th>
+                        <th>Doctor</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>APT001</td>
+                        <td>Ravi Kumar</td>
+                        <td>Dr. Ravi</td>
+                        <td>19-Jun-2026</td>
+                        <td>10:30 AM</td>
+                        <td><span class="scheduled">Scheduled</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>APT002</td>
+                        <td>Suresh</td>
+                        <td>Dr. Suresh</td>
+                        <td>19-Jun-2026</td>
+                        <td>11:00 AM</td>
+                        <td><span class="completed">Completed</span></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/appointments.js"></script>
+
+</body>
+</html>

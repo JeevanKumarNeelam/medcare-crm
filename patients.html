@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patients - Hospital CRM</title>
+
+    <link rel="stylesheet" href="css/patients.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i data-lucide="hospital"></i>
+            <span>Hospital CRM</span>
+        </div>
+
+        <ul class="menu">
+
+            <li>
+                <a href="dashboard.html">
+                    <i data-lucide="layout-dashboard"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="consult.html">
+                    <i data-lucide="stethoscope"></i>
+                    Consult
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="patients.html">
+                    <i data-lucide="users"></i>
+                    Patients
+                </a>
+            </li>
+
+            <li>
+                <a href="appointments.html">
+                    <i data-lucide="calendar-days"></i>
+                    Appointments
+                </a>
+            </li>
+
+            <li>
+                <a href="settings.html">
+                    <i data-lucide="settings"></i>
+                    Settings
+                </a>
+            </li>
+
+        </ul>
+
+        <div class="logout">
+            <a href="login.html">
+                <i data-lucide="log-out"></i>
+                Logout
+            </a>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <div class="topbar">
+            <div>
+                <h2>Patients</h2>
+                <p>Manage patient records</p>
+            </div>
+        </div>
+
+        <!-- Search Card -->
+
+        <div class="search-card">
+
+            <input type="text"
+                   id="searchInput"
+                   placeholder="Search by Patient ID, Name or Mobile">
+
+            <button id="searchBtn">
+                <i data-lucide="search"></i>
+                Search
+            </button>
+
+        </div>
+
+        <!-- Patient Table -->
+
+        <div class="table-card">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Patient ID</th>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                        <th>Mobile</th>
+                        <th>Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="patientTable">
+
+                    <tr>
+                        <td>PAT001</td>
+                        <td>Ravi Kumar</td>
+                        <td>32</td>
+                        <td>Male</td>
+                        <td>9876543210</td>
+                        <td>19-Jun-2026</td>
+                        <td>
+                            <button class="view-btn">View</button>
+                            <button class="print-btn">Print</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>PAT002</td>
+                        <td>Suresh</td>
+                        <td>45</td>
+                        <td>Male</td>
+                        <td>9876543211</td>
+                        <td>19-Jun-2026</td>
+                        <td>
+                            <button class="view-btn">View</button>
+                            <button class="print-btn">Print</button>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- Patient Modal -->
+
+<div class="modal" id="patientModal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+            <h3>Patient Details</h3>
+            <button id="closeModal">✕</button>
+        </div>
+
+        <div class="patient-details">
+
+            <p><strong>Patient ID:</strong> PAT001</p>
+            <p><strong>Name:</strong> Ravi Kumar</p>
+            <p><strong>Age:</strong> 32</p>
+            <p><strong>Gender:</strong> Male</p>
+            <p><strong>Mobile:</strong> 9876543210</p>
+            <p><strong>Address:</strong> Hyderabad</p>
+
+            <hr>
+
+            <h4>Consultation History</h4>
+
+            <ul>
+                <li>19-Jun-2026 - General Checkup</li>
+                <li>15-Jun-2026 - Follow Up</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/patients.js"></script>
+
+</body>
+</html>

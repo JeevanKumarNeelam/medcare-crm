@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.login-container{
+    width:100%;
+    max-width:450px;
+}
+
+.login-card{
+    background:#fff;
+    padding:40px;
+    border-radius:16px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.logo-box{
+    width:70px;
+    height:70px;
+    margin:auto;
+    border-radius:16px;
+    background:#0F4C81;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+}
+
+.logo-box svg{
+    width:34px;
+    height:34px;
+}
+
+h1{
+    text-align:center;
+    margin-top:20px;
+    color:#0F4C81;
+    font-size:28px;
+}
+
+p{
+    text-align:center;
+    color:#777;
+    margin-top:8px;
+    margin-bottom:30px;
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    font-size:14px;
+    font-weight:500;
+}
+
+.form-group input{
+    width:100%;
+    padding:14px;
+    border:1px solid #dcdcdc;
+    border-radius:10px;
+    outline:none;
+    font-size:14px;
+}
+
+.form-group input:focus{
+    border-color:#0F4C81;
+}
+
+.password-wrapper{
+    position:relative;
+}
+
+.password-wrapper button{
+    position:absolute;
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+    background:none;
+    border:none;
+    cursor:pointer;
+    color:#666;
+}
+
+.forgot-link{
+    text-align:right;
+    margin-bottom:20px;
+}
+
+.forgot-link a{
+    text-decoration:none;
+    color:#0F4C81;
+    font-size:14px;
+}
+
+.login-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    background:#0F4C81;
+    color:#fff;
+    border-radius:10px;
+    font-size:15px;
+    font-weight:500;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    background:#0b3961;
+}
+
+@media(max-width:480px){
+
+    .login-card{
+        padding:30px 20px;
+    }
+
+    h1{
+        font-size:24px;
+    }
+
+}
