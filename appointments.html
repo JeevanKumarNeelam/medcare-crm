@@ -56,74 +56,67 @@
 
         </div>
 
-        <div class="form-card">
+       <div class="form-card">
 
-            <h3>Book Appointment</h3>
+    <h3>Book Appointment</h3>
 
-            <div class="form-grid">
+    <div class="form-grid">
 
-                <input type="text" placeholder="Patient Name">
+        <input type="text" id="tokenNo" readonly placeholder="Token Number">
 
-                <input type="text" placeholder="Mobile Number">
+        <input type="text" id="patientName" placeholder="Patient Name">
 
-                <select>
-                    <option>Select Doctor</option>
-                    <option>Dr. Ravi</option>
-                    <option>Dr. Suresh</option>
-                </select>
+        <input type="text" id="mobileNumber" placeholder="Mobile Number">
 
-                <input type="date">
+        <select id="doctor">
+            <option>Select Doctor</option>
+            <option>Dr. Ravi Kumar</option>
+            <option>Dr. Suresh</option>
+            <option>Dr. Anil</option>
+        </select>
 
-                <input type="time">
+        <input type="date" id="appointmentDate">
 
-            </div>
+        <input type="time" id="appointmentTime">
 
-            <button class="save-btn">
-                Book Appointment
-            </button>
+        <select id="appointmentType">
+            <option>Walk-In</option>
+            <option>Scheduled</option>
+        </select>
 
-        </div>
+    </div>
 
-        <div class="table-card">
+    <button class="save-btn">
+        Book Appointment
+    </button>
 
-            <table>
+</div>
 
-                <thead>
-                    <tr>
-                        <th>ID</th>
-                        <th>Patient</th>
-                        <th>Doctor</th>
-                        <th>Date</th>
-                        <th>Time</th>
-                        <th>Status</th>
-                    </tr>
-                </thead>
+<div class="table-card">
 
-                <tbody>
+    <table>
 
-                    <tr>
-                        <td>APT001</td>
-                        <td>Ravi Kumar</td>
-                        <td>Dr. Ravi</td>
-                        <td>19-Jun-2026</td>
-                        <td>10:30 AM</td>
-                        <td><span class="scheduled">Scheduled</span></td>
-                    </tr>
+        <thead>
+            <tr>
+                <th>Token</th>
+                <th>Patient Name</th>
+                <th>Mobile</th>
+                <th>Doctor</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Type</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
 
-                    <tr>
-                        <td>APT002</td>
-                        <td>Suresh</td>
-                        <td>Dr. Suresh</td>
-                        <td>19-Jun-2026</td>
-                        <td>11:00 AM</td>
-                        <td><span class="completed">Completed</span></td>
-                    </tr>
+        <tbody id="appointmentTable">
 
-                </tbody>
+        </tbody>
 
-            </table>
+    </table>
 
-        </div>
+</div>
 
     </main>
 

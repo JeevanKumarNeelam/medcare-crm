@@ -204,3 +204,54 @@ table th{
     }
 
 }
+
+.actions{
+    margin-top:40px;
+    background:#fff;
+    padding:40px;
+    border-radius:14px;
+    box-shadow:0 2px 12px rgba(0,0,0,.05);
+}
+
+.section-header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.action-grid{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.action-grid button{
+    min-width:200px;
+    height:120px;
+    border:none;
+    background:#0F4C81;
+    color:#fff;
+    border-radius:14px;
+    cursor:pointer;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+
+    font-size:15px;
+    font-weight:500;
+
+    transition:.3s;
+}
+
+.action-grid button:hover{
+    transform:translateY(-4px);
+}
+
+.action-grid svg{
+    width:28px;
+    height:28px;
+}

@@ -40,47 +40,120 @@
 
 <div class="settings-grid">
 
-<div class="card">
 
-<h3>Hospital Information</h3>
-
-<input type="text" placeholder="Hospital Name">
-<input type="text" placeholder="Phone Number">
-<input type="email" placeholder="Email Address">
-<textarea placeholder="Hospital Address"></textarea>
-
-<button>Save Details</button>
-
-</div>
+<!-- Hospital Information -->
 
 <div class="card">
 
-<h3>Doctor Management</h3>
+    <h3>Hospital Information</h3>
 
-<input type="text" placeholder="Doctor Name">
+    <input type="text" id="hospitalName"
+    placeholder="Hospital Name">
 
-<select>
-<option>Select Department</option>
-<option>General Medicine</option>
-<option>Cardiology</option>
-<option>Orthopedics</option>
-</select>
+    <input type="text" id="hospitalPhone"
+    placeholder="Phone Number">
 
-<button>Add Doctor</button>
+    <input type="email" id="hospitalEmail"
+    placeholder="Email Address">
+
+    <textarea id="hospitalAddress"
+    placeholder="Hospital Address"></textarea>
+
+    <button id="saveHospitalBtn">
+        Save Hospital Details
+    </button>
 
 </div>
+
+<!-- Doctor Management -->
 
 <div class="card">
 
-<h3>Departments</h3>
+    <h3>Doctor Management</h3>
 
-<input type="text" placeholder="Department Name">
+    <input type="text"
+    id="doctorName"
+    placeholder="Doctor Name">
 
-<button>Add Department</button>
+    <input type="text"
+    id="doctorQualification"
+    placeholder="Qualification">
+
+    <select id="doctorDepartment">
+
+        <option>
+            Select Department
+        </option>
+
+    </select>
+
+    <input type="number"
+    id="consultationFee"
+    placeholder="Consultation Fee">
+
+    <button id="addDoctorBtn">
+        Add Doctor
+    </button>
+
+    <hr>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Doctor</th>
+                <th>Department</th>
+                <th>Fee</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="doctorTable">
+
+        </tbody>
+
+    </table>
 
 </div>
 
+<!-- Department Management -->
+
+<div class="card">
+
+    <h3>Department Management</h3>
+
+    <input type="text"
+    id="departmentName"
+    placeholder="Department Name">
+
+    <button id="addDepartmentBtn">
+        Add Department
+    </button>
+
+    <hr>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Department</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="departmentTable">
+
+        </tbody>
+
+    </table>
+
 </div>
+
+
+</div>
+
+
+
 
 </main>
 

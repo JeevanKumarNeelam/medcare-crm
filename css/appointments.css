@@ -130,3 +130,22 @@ background:#d4edda;
 padding:6px 10px;
 border-radius:20px;
 }
+
+.view-btn{
+    background:#1ABC9C;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-right:5px;
+}
+
+.edit-btn{
+    background:#ff4d4f;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+    cursor:pointer;
+}
